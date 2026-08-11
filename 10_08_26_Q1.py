@@ -1,3 +1,4 @@
+# Word Frequency Analyzer 
 txt = input("Enter a text or a pragraph: ")
 c = txt.lower()
 words = c.split()
