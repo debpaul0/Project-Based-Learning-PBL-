@@ -1,3 +1,4 @@
+# Chatbot for frequently asked questions
 print("FAQ Chatbot")
 print("Type 'exit' to end the conversation")
 
